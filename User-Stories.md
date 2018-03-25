@@ -2,5 +2,8 @@
 * As a visitor, I would like to browse other people's content by their content type (poems, images, songs, etc.)
 * As a visitor, I would like to see the details of a specific post that has been listed.
 * As a visitor, I would like to be informed if I enter an invalid URL.
-* As a user, I would to delete my posts.
+* As a visitor, I would like to create a User profile.
+* As a user, I would like to be able to log into the site.
+* As a user, I would like to create posts. 
+* As a user, I would like to delete my posts.
 * As a user, I would like to edit my posts.
