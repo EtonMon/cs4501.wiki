@@ -5,9 +5,11 @@
 * As a visitor, I would like to create a User profile.
 * As a visitor, I would like to search for posts.
 * As a visitor, I would like to filter my searches by type of content.
+* As a visitor, I would like to see recommended items for the item I am viewing.
 * As a user, I would like to be able to log into the site.
 * As a user, I would like to create posts. 
 * As a user, I would like to delete my posts.
 * As a user, I would like to edit my posts.
 * As a user, I would like to search for posts.
 * As a user, I would like to filter my searches by type of content.
+* As a user, I would like to see recommended items for the item I am viewing.
